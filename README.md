@@ -1,4 +1,4 @@
-# 🗂️ Kanban
+# Kanban
 
 App móvil (Flutter) para organizar tareas con tableros estilo Kanban: creá tableros, armá tus columnas (Por hacer, Haciendo, Hecho…) y movés las tarjetas entre ellas **arrastrándolas**. Todo queda guardado en el teléfono.
 
@@ -9,10 +9,10 @@ Proyecto de portafolio — desarrollado con Flutter + Dart.
 * Crear, renombrar y 🗑️ borrar **tableros** (deslizá para eliminar, con confirmación).
 * **Columnas** personalizables dentro de cada tablero: crear, renombrar, borrar y reordenar (mover ← / →).
 * **Tarjetas** con título, descripción y color: crear, editar y borrar.
-* ⭐ **Arrastrar y soltar** (drag & drop) tarjetas entre columnas y reordenarlas — hecho a mano con `Draggable` / `DragTarget`.
+* **Arrastrar y soltar** (drag & drop) tarjetas entre columnas y reordenarlas — hecho a mano con `Draggable` / `DragTarget`.
 * Guardado local con **SQLite**: tableros, columnas y tarjetas siguen ahí aunque cierres la app (datos relacionados con *foreign keys* y borrado en cascada).
-* 🎨 Color por tarjeta (banda lateral) y acento de color por columna.
-* 🌙 Modo **claro / oscuro**.
+* Color por tarjeta (banda lateral) y acento de color por columna.
+* Modo **claro / oscuro**.
 * Animaciones suaves (transiciones de pantalla, resaltado al arrastrar).
 * Las columnas **crecen según sus tarjetas** y el tablero scrollea en ambas direcciones.
 * 🇨🇷 Interfaz en español.
@@ -55,10 +55,6 @@ Para generar el APK de instalación:
 ```
 flutter build apk --release
 ```
-
-## Capturas del proyecto
-
-_(Agregá acá tus capturas: la lista de tableros, un tablero con sus columnas, el drag & drop y el modo oscuro.)_
 
 ## Autor
 
